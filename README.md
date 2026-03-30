@@ -1,7 +1,7 @@
 # Open Source Software Lab - Assignment
 
-**Student Name:** Nayansi Anand 
-**Roll Number:** 24MEI10051  
+**Student Name:** Ansh Rawat 
+**Roll Number:** 24BAI10340
 **Chosen Software:** Python
 
 ---
