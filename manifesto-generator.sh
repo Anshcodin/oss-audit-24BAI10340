@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Script 5: The Open Source Manifesto Generator (Unit 5)
-# Author: Nayansi Anand | Course: Open Source Software
+# Author: Ansh Rawat | Course: Open Source Software
 # Chosen Software: Python
 
 # Demonstrating alias concept:
