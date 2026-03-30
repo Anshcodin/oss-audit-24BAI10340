@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Script 4: Log File Analyzer (Units 2 & 5)
-# Author: Nayansi Anand | Course: Open Source Software
+# Author: Ansh Rawat | Course: Open Source Software
 # Chosen Software: Python
 
 # ===========================
